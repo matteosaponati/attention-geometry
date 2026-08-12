@@ -1,0 +1,40 @@
+{
+  "steps": 1000,
+  "batch_size": 32,
+  "sequence_length": 16,
+  "vocabulary_size": 256,
+  "hidden_bits": 1,
+  "uniform_mask_probability": 0.15,
+  "target_ar_probability": 0.3,
+  "learning_rate": 0.001,
+  "warmup_steps": 50,
+  "learning_rate_schedule": "constant",
+  "validation_batches": 64,
+  "curve_validation_batches": 16,
+  "curve_every": 50,
+  "architecture": "attention_mlp",
+  "mlp_expansion": 4,
+  "dimensions": [
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96,
+    128,
+    192,
+    256
+  ],
+  "repeats": 5,
+  "seed": 20260804,
+  "datasets": [
+    "reciprocal_two_cycle",
+    "irreversible"
+  ],
+  "objectives": [
+    "uniform_mlm",
+    "target_only_ar"
+  ]
+}

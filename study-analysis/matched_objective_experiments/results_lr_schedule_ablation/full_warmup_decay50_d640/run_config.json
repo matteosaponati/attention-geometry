@@ -1,0 +1,60 @@
+{
+  "steps": 1000,
+  "batch_size": 32,
+  "sequence_length": 16,
+  "vocabulary_size": 256,
+  "hidden_bits": 1,
+  "uniform_mask_probability": 0.15,
+  "target_ar_probability": 0.3,
+  "learning_rate": 0.001,
+  "warmup_steps": 50,
+  "learning_rate_schedule": "warmup_linear_decay",
+  "validation_batches": 64,
+  "curve_validation_batches": 16,
+  "curve_every": 50,
+  "architecture": "attention_only",
+  "mlp_expansion": 4,
+  "dimensions": [
+    640
+  ],
+  "repeats": 5,
+  "repeat_indices": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "seed": 20260804,
+  "datasets": [
+    "reciprocal_two_cycle",
+    "irreversible"
+  ],
+  "objectives": [
+    "uniform_mlm",
+    "target_only_ar"
+  ],
+  "paired_seed_reference_dimensions": [
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96,
+    128,
+    192,
+    256,
+    320,
+    384,
+    512,
+    640,
+    768,
+    1024,
+    1280,
+    1536,
+    1792,
+    2048
+  ]
+}

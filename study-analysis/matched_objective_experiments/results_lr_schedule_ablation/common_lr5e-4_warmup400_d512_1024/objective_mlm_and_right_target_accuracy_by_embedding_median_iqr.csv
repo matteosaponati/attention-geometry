@@ -1,0 +1,17 @@
+objective,dataset,metric,dimension,seeds,q1,median,q3
+uniform_mlm,reciprocal_two_cycle,diagnostic_mlm_accuracy,512,5,0.8467241033860949,0.8501238645747317,0.859019084752719
+uniform_mlm,reciprocal_two_cycle,diagnostic_mlm_accuracy,640,5,0.8439542483660131,0.8493791980460004,0.8529587567244471
+uniform_mlm,reciprocal_two_cycle,diagnostic_mlm_accuracy,768,5,0.8508072756999796,0.8524688879967884,0.8531944722611656
+uniform_mlm,reciprocal_two_cycle,diagnostic_mlm_accuracy,1024,5,0.8432608253710103,0.8433493589743589,0.8508253515386183
+uniform_mlm,irreversible,diagnostic_mlm_accuracy,512,5,0.23181083265966046,0.23321979563213785,0.23327377407186817
+uniform_mlm,irreversible,diagnostic_mlm_accuracy,640,5,0.2330978809283552,0.2348870343985345,0.2376967523411038
+uniform_mlm,irreversible,diagnostic_mlm_accuracy,768,5,0.23474747474747476,0.23736852959373067,0.2376555600160578
+uniform_mlm,irreversible,diagnostic_mlm_accuracy,1024,5,0.23048705930303648,0.231125427823636,0.23236430168733482
+target_only_ar,reciprocal_two_cycle,causal_target_accuracy,512,5,1.0,1.0,1.0
+target_only_ar,reciprocal_two_cycle,causal_target_accuracy,640,5,1.0,1.0,1.0
+target_only_ar,reciprocal_two_cycle,causal_target_accuracy,768,5,1.0,1.0,1.0
+target_only_ar,reciprocal_two_cycle,causal_target_accuracy,1024,5,1.0,1.0,1.0
+target_only_ar,irreversible,causal_target_accuracy,512,5,0.92926025390625,0.9315185546875,0.93304443359375
+target_only_ar,irreversible,causal_target_accuracy,640,5,0.9345703125,0.9349365234375,0.93505859375
+target_only_ar,irreversible,causal_target_accuracy,768,5,0.9345703125,0.934814453125,0.93505859375
+target_only_ar,irreversible,causal_target_accuracy,1024,5,0.9354248046875,0.93646240234375,0.938232421875

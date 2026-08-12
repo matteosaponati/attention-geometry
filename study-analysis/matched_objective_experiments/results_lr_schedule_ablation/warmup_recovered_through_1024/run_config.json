@@ -1,0 +1,120 @@
+{
+  "steps": 1000,
+  "batch_size": 32,
+  "sequence_length": 16,
+  "vocabulary_size": 256,
+  "hidden_bits": 1,
+  "uniform_mask_probability": 0.15,
+  "target_ar_probability": 0.3,
+  "learning_rate": 0.001,
+  "warmup_steps": null,
+  "learning_rate_schedule": "mixed_by_dimension",
+  "validation_batches": 64,
+  "curve_validation_batches": 16,
+  "curve_every": 50,
+  "architecture": "attention_only",
+  "mlp_expansion": 4,
+  "dimensions": [
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96,
+    128,
+    192,
+    256,
+    320,
+    384,
+    512,
+    640,
+    768,
+    1024
+  ],
+  "repeats": 5,
+  "seed": 20260804,
+  "datasets": [
+    "reciprocal_two_cycle",
+    "irreversible"
+  ],
+  "objectives": [
+    "uniform_mlm",
+    "target_only_ar"
+  ],
+  "schedule_by_dimension": {
+    "8": {
+      "learning_rate_schedule": "constant",
+      "warmup_steps": 0
+    },
+    "12": {
+      "learning_rate_schedule": "constant",
+      "warmup_steps": 0
+    },
+    "16": {
+      "learning_rate_schedule": "constant",
+      "warmup_steps": 0
+    },
+    "24": {
+      "learning_rate_schedule": "constant",
+      "warmup_steps": 0
+    },
+    "32": {
+      "learning_rate_schedule": "constant",
+      "warmup_steps": 0
+    },
+    "48": {
+      "learning_rate_schedule": "constant",
+      "warmup_steps": 0
+    },
+    "64": {
+      "learning_rate_schedule": "constant",
+      "warmup_steps": 0
+    },
+    "96": {
+      "learning_rate_schedule": "constant",
+      "warmup_steps": 0
+    },
+    "128": {
+      "learning_rate_schedule": "constant",
+      "warmup_steps": 0
+    },
+    "192": {
+      "learning_rate_schedule": "constant",
+      "warmup_steps": 0
+    },
+    "256": {
+      "learning_rate_schedule": "constant",
+      "warmup_steps": 0
+    },
+    "320": {
+      "learning_rate_schedule": "constant",
+      "warmup_steps": 0
+    },
+    "384": {
+      "learning_rate_schedule": "constant",
+      "warmup_steps": 0
+    },
+    "512": {
+      "learning_rate_schedule": "constant",
+      "warmup_steps": 0
+    },
+    "640": {
+      "learning_rate_schedule": "warmup_linear_decay",
+      "warmup_steps": 50
+    },
+    "768": {
+      "learning_rate_schedule": "constant",
+      "warmup_steps": 0
+    },
+    "1024": {
+      "learning_rate_schedule": "warmup_linear_decay",
+      "warmup_steps": 400
+    }
+  },
+  "replacement_sources": {
+    "640": "full_warmup_decay50_d640",
+    "1024": "full_warmup_decay400_d1024"
+  }
+}

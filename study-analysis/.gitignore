@@ -1,0 +1,6 @@
+.python_deps/
+__pycache__/
+.pycache/
+.mplconfig/
+.uvcache/
+.DS_Store

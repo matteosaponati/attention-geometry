@@ -1,0 +1,137 @@
+{
+  "steps": 1000,
+  "batch_size": 32,
+  "sequence_length": 16,
+  "vocabulary_size": 256,
+  "hidden_bits": 1,
+  "uniform_mask_probability": 0.15,
+  "target_ar_probability": 0.3,
+  "learning_rate": "mixed_by_dimension",
+  "warmup_steps": "mixed_by_dimension",
+  "learning_rate_schedule": "mixed_by_dimension",
+  "validation_batches": 64,
+  "curve_validation_batches": 16,
+  "curve_every": 50,
+  "architecture": "attention_only",
+  "mlp_expansion": 4,
+  "dimensions": [
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96,
+    128,
+    192,
+    256,
+    320,
+    384,
+    512,
+    640,
+    768,
+    1024
+  ],
+  "repeats": 5,
+  "seed": 20260804,
+  "datasets": [
+    "reciprocal_two_cycle",
+    "irreversible"
+  ],
+  "objectives": [
+    "uniform_mlm",
+    "target_only_ar"
+  ],
+  "schedule_by_dimension": {
+    "8": {
+      "learning_rate": 0.001,
+      "warmup_steps": 0,
+      "learning_rate_schedule": "constant"
+    },
+    "12": {
+      "learning_rate": 0.001,
+      "warmup_steps": 0,
+      "learning_rate_schedule": "constant"
+    },
+    "16": {
+      "learning_rate": 0.001,
+      "warmup_steps": 0,
+      "learning_rate_schedule": "constant"
+    },
+    "24": {
+      "learning_rate": 0.001,
+      "warmup_steps": 0,
+      "learning_rate_schedule": "constant"
+    },
+    "32": {
+      "learning_rate": 0.001,
+      "warmup_steps": 0,
+      "learning_rate_schedule": "constant"
+    },
+    "48": {
+      "learning_rate": 0.001,
+      "warmup_steps": 0,
+      "learning_rate_schedule": "constant"
+    },
+    "64": {
+      "learning_rate": 0.001,
+      "warmup_steps": 0,
+      "learning_rate_schedule": "constant"
+    },
+    "96": {
+      "learning_rate": 0.001,
+      "warmup_steps": 0,
+      "learning_rate_schedule": "constant"
+    },
+    "128": {
+      "learning_rate": 0.001,
+      "warmup_steps": 0,
+      "learning_rate_schedule": "constant"
+    },
+    "192": {
+      "learning_rate": 0.001,
+      "warmup_steps": 0,
+      "learning_rate_schedule": "constant"
+    },
+    "256": {
+      "learning_rate": 0.001,
+      "warmup_steps": 0,
+      "learning_rate_schedule": "constant"
+    },
+    "320": {
+      "learning_rate": 0.001,
+      "warmup_steps": 0,
+      "learning_rate_schedule": "constant"
+    },
+    "384": {
+      "learning_rate": 0.001,
+      "warmup_steps": 0,
+      "learning_rate_schedule": "constant"
+    },
+    "512": {
+      "learning_rate": 0.0005,
+      "warmup_steps": 400,
+      "learning_rate_schedule": "warmup_linear_decay"
+    },
+    "640": {
+      "learning_rate": 0.0005,
+      "warmup_steps": 400,
+      "learning_rate_schedule": "warmup_linear_decay"
+    },
+    "768": {
+      "learning_rate": 0.0005,
+      "warmup_steps": 400,
+      "learning_rate_schedule": "warmup_linear_decay"
+    },
+    "1024": {
+      "learning_rate": 0.0005,
+      "warmup_steps": 400,
+      "learning_rate_schedule": "warmup_linear_decay"
+    }
+  },
+  "sources": {
+    "earlier_widths": "/Users/matteosaponati/Documents/presentation-flourish/matched_objective_experiments/results_lr_schedule_ablation/constant_lr_extended_to_2048",
+    "new_large_widths": "/Users/matteosaponati/Documents/presentation-flourish/matched_objective_experiments/results_lr_schedule_ablation/common_lr5e-4_warmup400_d512_1024"
+  }
+}
