@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="1018" viewBox="0 0 810 1018">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:12px;fill:#222}.title{font-size:18px}.subtitle{font-size:12px;fill:#555}.panel-title{font-size:14px;font-weight:600}.axis{stroke:#333;stroke-width:1}.grid{stroke:#ddd;stroke-width:1}.zero{stroke:#666;stroke-width:1.2}.line{fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}</style>
+<rect x="0" y="0" width="810" height="1018" fill="white"/>
+<text x="405.0" y="26" text-anchor="middle" class="title">BERT-family layer-wise off-diagonal symmetry scores</text>
+<text x="405.0" y="46" text-anchor="middle" class="subtitle">Score: (tr(M^2) - sum_i M_ii^2) / (||M||_F^2 - sum_i M_ii^2)</text>
+<text x="92" y="80" class="panel-title">BERT tiny (2 layers)</text>
+<line x1="92.0" y1="235.7" x2="382.0" y2="235.7" class="grid"/>
+<text x="84.0" y="239.7" text-anchor="end" class="subtitle">-0.1</text>
+<line x1="92.0" y1="219.0" x2="382.0" y2="219.0" class="zero"/>
+<text x="84.0" y="223.0" text-anchor="end" class="subtitle">0.0</text>
+<line x1="92.0" y1="185.7" x2="382.0" y2="185.7" class="grid"/>
+<text x="84.0" y="189.7" text-anchor="end" class="subtitle">0.2</text>
+<line x1="92.0" y1="152.3" x2="382.0" y2="152.3" class="grid"/>
+<text x="84.0" y="156.3" text-anchor="end" class="subtitle">0.4</text>
+<line x1="92.0" y1="119.0" x2="382.0" y2="119.0" class="grid"/>
+<text x="84.0" y="123.0" text-anchor="end" class="subtitle">0.6</text>
+<line x1="92.0" y1="244.0" x2="382.0" y2="244.0" class="axis"/>
+<line x1="92.0" y1="94.0" x2="92.0" y2="244.0" class="axis"/>
+<text x="92.0" y="262.0" text-anchor="middle" class="subtitle">1</text>
+<text x="382.0" y="262.0" text-anchor="middle" class="subtitle">2</text>
+<text x="237.0" y="277.0" text-anchor="middle" class="subtitle">Layer</text>
+<path d="M 92.00 215.33 L 382.00 220.13" class="line" stroke="#9467bd"/>
+<path d="M 92.00 214.10 L 382.00 219.33" class="line" stroke="#8c564b"/>
+<path d="M 92.00 219.61 L 382.00 219.14" class="line" stroke="#e377c2"/>
+<path d="M 92.00 218.40 L 382.00 219.64" class="line" stroke="#7f7f7f"/>
+<path d="M 92.00 125.74 L 382.00 66.64" class="line" stroke="#1f77b4"/>
+<path d="M 92.00 137.01 L 382.00 120.10" class="line" stroke="#ff7f0e"/>
+<path d="M 92.00 180.12 L 382.00 180.44" class="line" stroke="#2ca02c"/>
+<text x="452" y="80" class="panel-title">BERT mini (4 layers)</text>
+<line x1="452.0" y1="235.7" x2="742.0" y2="235.7" class="grid"/>
+<text x="444.0" y="239.7" text-anchor="end" class="subtitle">-0.1</text>
+<line x1="452.0" y1="219.0" x2="742.0" y2="219.0" class="zero"/>
+<text x="444.0" y="223.0" text-anchor="end" class="subtitle">0.0</text>
+<line x1="452.0" y1="185.7" x2="742.0" y2="185.7" class="grid"/>
+<text x="444.0" y="189.7" text-anchor="end" class="subtitle">0.2</text>
+<line x1="452.0" y1="152.3" x2="742.0" y2="152.3" class="grid"/>
+<text x="444.0" y="156.3" text-anchor="end" class="subtitle">0.4</text>
+<line x1="452.0" y1="119.0" x2="742.0" y2="119.0" class="grid"/>
+<text x="444.0" y="123.0" text-anchor="end" class="subtitle">0.6</text>
+<line x1="452.0" y1="244.0" x2="742.0" y2="244.0" class="axis"/>
+<line x1="452.0" y1="94.0" x2="452.0" y2="244.0" class="axis"/>
+<text x="452.0" y="262.0" text-anchor="middle" class="subtitle">1</text>
+<text x="548.7" y="262.0" text-anchor="middle" class="subtitle">2</text>
+<text x="742.0" y="262.0" text-anchor="middle" class="subtitle">4</text>
+<text x="597.0" y="277.0" text-anchor="middle" class="subtitle">Layer</text>
+<path d="M 452.00 217.67 L 548.67 217.32 L 645.33 218.22 L 742.00 220.25" class="line" stroke="#9467bd"/>
+<path d="M 452.00 218.94 L 548.67 218.62 L 645.33 218.12 L 742.00 219.92" class="line" stroke="#8c564b"/>
+<path d="M 452.00 219.85 L 548.67 216.57 L 645.33 218.56 L 742.00 219.88" class="line" stroke="#e377c2"/>
+<path d="M 452.00 219.88 L 548.67 217.68 L 645.33 220.06 L 742.00 219.18" class="line" stroke="#7f7f7f"/>
+<path d="M 452.00 112.73 L 548.67 125.25 L 645.33 91.55 L 742.00 122.25" class="line" stroke="#1f77b4"/>
+<path d="M 452.00 194.96 L 548.67 206.58 L 645.33 199.93 L 742.00 148.13" class="line" stroke="#ff7f0e"/>
+<path d="M 452.00 178.73 L 548.67 185.22 L 645.33 209.15 L 742.00 170.28" class="line" stroke="#2ca02c"/>
+<text x="92" y="300" class="panel-title">BERT small (4 layers)</text>
+<line x1="92.0" y1="455.7" x2="382.0" y2="455.7" class="grid"/>
+<text x="84.0" y="459.7" text-anchor="end" class="subtitle">-0.1</text>
+<line x1="92.0" y1="439.0" x2="382.0" y2="439.0" class="zero"/>
+<text x="84.0" y="443.0" text-anchor="end" class="subtitle">0.0</text>
+<line x1="92.0" y1="405.7" x2="382.0" y2="405.7" class="grid"/>
+<text x="84.0" y="409.7" text-anchor="end" class="subtitle">0.2</text>
+<line x1="92.0" y1="372.3" x2="382.0" y2="372.3" class="grid"/>
+<text x="84.0" y="376.3" text-anchor="end" class="subtitle">0.4</text>
+<line x1="92.0" y1="339.0" x2="382.0" y2="339.0" class="grid"/>
+<text x="84.0" y="343.0" text-anchor="end" class="subtitle">0.6</text>
+<line x1="92.0" y1="464.0" x2="382.0" y2="464.0" class="axis"/>
+<line x1="92.0" y1="314.0" x2="92.0" y2="464.0" class="axis"/>
+<text x="92.0" y="482.0" text-anchor="middle" class="subtitle">1</text>
+<text x="188.7" y="482.0" text-anchor="middle" class="subtitle">2</text>
+<text x="382.0" y="482.0" text-anchor="middle" class="subtitle">4</text>
+<text x="237.0" y="497.0" text-anchor="middle" class="subtitle">Layer</text>
+<path d="M 92.00 438.80 L 188.67 438.92 L 285.33 438.99 L 382.00 439.26" class="line" stroke="#9467bd"/>
+<path d="M 92.00 438.74 L 188.67 439.14 L 285.33 439.01 L 382.00 438.79" class="line" stroke="#8c564b"/>
+<path d="M 92.00 439.41 L 188.67 439.20 L 285.33 439.89 L 382.00 440.04" class="line" stroke="#e377c2"/>
+<path d="M 92.00 439.29 L 188.67 439.26 L 285.33 438.47 L 382.00 439.34" class="line" stroke="#7f7f7f"/>
+<path d="M 92.00 311.53 L 188.67 350.27 L 285.33 309.30 L 382.00 339.73" class="line" stroke="#1f77b4"/>
+<path d="M 92.00 423.09 L 188.67 424.39 L 285.33 428.67 L 382.00 383.91" class="line" stroke="#ff7f0e"/>
+<path d="M 92.00 409.47 L 188.67 417.59 L 285.33 408.05 L 382.00 394.75" class="line" stroke="#2ca02c"/>
+<text x="452" y="300" class="panel-title">BERT medium (8 layers)</text>
+<line x1="452.0" y1="455.7" x2="742.0" y2="455.7" class="grid"/>
+<text x="444.0" y="459.7" text-anchor="end" class="subtitle">-0.1</text>
+<line x1="452.0" y1="439.0" x2="742.0" y2="439.0" class="zero"/>
+<text x="444.0" y="443.0" text-anchor="end" class="subtitle">0.0</text>
+<line x1="452.0" y1="405.7" x2="742.0" y2="405.7" class="grid"/>
+<text x="444.0" y="409.7" text-anchor="end" class="subtitle">0.2</text>
+<line x1="452.0" y1="372.3" x2="742.0" y2="372.3" class="grid"/>
+<text x="444.0" y="376.3" text-anchor="end" class="subtitle">0.4</text>
+<line x1="452.0" y1="339.0" x2="742.0" y2="339.0" class="grid"/>
+<text x="444.0" y="343.0" text-anchor="end" class="subtitle">0.6</text>
+<line x1="452.0" y1="464.0" x2="742.0" y2="464.0" class="axis"/>
+<line x1="452.0" y1="314.0" x2="452.0" y2="464.0" class="axis"/>
+<text x="452.0" y="482.0" text-anchor="middle" class="subtitle">1</text>
+<text x="576.3" y="482.0" text-anchor="middle" class="subtitle">4</text>
+<text x="742.0" y="482.0" text-anchor="middle" class="subtitle">8</text>
+<text x="597.0" y="497.0" text-anchor="middle" class="subtitle">Layer</text>
+<path d="M 452.00 438.72 L 493.43 438.88 L 534.86 438.81 L 576.29 439.51 L 617.71 438.97 L 659.14 438.90 L 700.57 438.34 L 742.00 438.62" class="line" stroke="#9467bd"/>
+<path d="M 452.00 439.58 L 493.43 438.75 L 534.86 439.79 L 576.29 438.21 L 617.71 438.87 L 659.14 439.76 L 700.57 439.05 L 742.00 438.86" class="line" stroke="#8c564b"/>
+<path d="M 452.00 439.23 L 493.43 438.73 L 534.86 438.70 L 576.29 439.29 L 617.71 438.73 L 659.14 439.50 L 700.57 438.96 L 742.00 439.42" class="line" stroke="#e377c2"/>
+<path d="M 452.00 438.71 L 493.43 438.27 L 534.86 437.69 L 576.29 439.18 L 617.71 438.95 L 659.14 438.88 L 700.57 438.69 L 742.00 438.30" class="line" stroke="#7f7f7f"/>
+<path d="M 452.00 335.30 L 493.43 347.79 L 534.86 345.40 L 576.29 340.88 L 617.71 310.80 L 659.14 339.35 L 700.57 342.68 L 742.00 341.35" class="line" stroke="#1f77b4"/>
+<path d="M 452.00 425.25 L 493.43 424.19 L 534.86 428.44 L 576.29 425.63 L 617.71 435.53 L 659.14 433.48 L 700.57 393.45 L 742.00 383.57" class="line" stroke="#ff7f0e"/>
+<path d="M 452.00 396.07 L 493.43 402.68 L 534.86 406.05 L 576.29 407.74 L 617.71 431.29 L 659.14 430.60 L 700.57 402.86 L 742.00 394.42" class="line" stroke="#2ca02c"/>
+<text x="92" y="520" class="panel-title">BERT base (12 layers)</text>
+<line x1="92.0" y1="675.7" x2="382.0" y2="675.7" class="grid"/>
+<text x="84.0" y="679.7" text-anchor="end" class="subtitle">-0.1</text>
+<line x1="92.0" y1="659.0" x2="382.0" y2="659.0" class="zero"/>
+<text x="84.0" y="663.0" text-anchor="end" class="subtitle">0.0</text>
+<line x1="92.0" y1="625.7" x2="382.0" y2="625.7" class="grid"/>
+<text x="84.0" y="629.7" text-anchor="end" class="subtitle">0.2</text>
+<line x1="92.0" y1="592.3" x2="382.0" y2="592.3" class="grid"/>
+<text x="84.0" y="596.3" text-anchor="end" class="subtitle">0.4</text>
+<line x1="92.0" y1="559.0" x2="382.0" y2="559.0" class="grid"/>
+<text x="84.0" y="563.0" text-anchor="end" class="subtitle">0.6</text>
+<line x1="92.0" y1="684.0" x2="382.0" y2="684.0" class="axis"/>
+<line x1="92.0" y1="534.0" x2="92.0" y2="684.0" class="axis"/>
+<text x="92.0" y="702.0" text-anchor="middle" class="subtitle">1</text>
+<text x="223.8" y="702.0" text-anchor="middle" class="subtitle">6</text>
+<text x="382.0" y="702.0" text-anchor="middle" class="subtitle">12</text>
+<text x="237.0" y="717.0" text-anchor="middle" class="subtitle">Layer</text>
+<path d="M 92.00 659.20 L 118.36 659.14 L 144.73 659.39 L 171.09 658.83 L 197.45 659.02 L 223.82 658.78 L 250.18 658.93 L 276.55 658.89 L 302.91 658.98 L 329.27 658.67 L 355.64 659.16 L 382.00 659.22" class="line" stroke="#9467bd"/>
+<path d="M 92.00 659.45 L 118.36 659.06 L 144.73 658.91 L 171.09 659.83 L 197.45 659.26 L 223.82 658.77 L 250.18 659.11 L 276.55 659.43 L 302.91 658.85 L 329.27 659.38 L 355.64 658.66 L 382.00 658.74" class="line" stroke="#8c564b"/>
+<path d="M 92.00 659.17 L 118.36 659.14 L 144.73 658.95 L 171.09 658.67 L 197.45 659.24 L 223.82 658.30 L 250.18 659.35 L 276.55 658.89 L 302.91 659.04 L 329.27 658.89 L 355.64 659.01 L 382.00 659.48" class="line" stroke="#e377c2"/>
+<path d="M 92.00 659.55 L 118.36 659.39 L 144.73 659.27 L 171.09 658.53 L 197.45 658.78 L 223.82 659.47 L 250.18 658.58 L 276.55 658.92 L 302.91 658.93 L 329.27 658.73 L 355.64 658.43 L 382.00 659.35" class="line" stroke="#7f7f7f"/>
+<path d="M 92.00 570.81 L 118.36 557.77 L 144.73 674.98 L 171.09 563.21 L 197.45 576.14 L 223.82 564.21 L 250.18 579.73 L 276.55 558.30 L 302.91 573.82 L 329.27 588.80 L 355.64 599.02 L 382.00 598.34" class="line" stroke="#1f77b4"/>
+<path d="M 92.00 645.61 L 118.36 656.13 L 144.73 652.61 L 171.09 650.15 L 197.45 655.63 L 223.82 660.59 L 250.18 659.66 L 276.55 658.01 L 302.91 657.94 L 329.27 655.57 L 355.64 651.68 L 382.00 645.19" class="line" stroke="#ff7f0e"/>
+<path d="M 92.00 639.99 L 118.36 650.10 L 144.73 648.76 L 171.09 647.99 L 197.45 643.58 L 223.82 643.26 L 250.18 643.26 L 276.55 636.23 L 302.91 637.96 L 329.27 650.06 L 355.64 651.90 L 382.00 648.01" class="line" stroke="#2ca02c"/>
+<text x="452" y="520" class="panel-title">BERT large (24 layers)</text>
+<line x1="452.0" y1="675.7" x2="742.0" y2="675.7" class="grid"/>
+<text x="444.0" y="679.7" text-anchor="end" class="subtitle">-0.1</text>
+<line x1="452.0" y1="659.0" x2="742.0" y2="659.0" class="zero"/>
+<text x="444.0" y="663.0" text-anchor="end" class="subtitle">0.0</text>
+<line x1="452.0" y1="625.7" x2="742.0" y2="625.7" class="grid"/>
+<text x="444.0" y="629.7" text-anchor="end" class="subtitle">0.2</text>
+<line x1="452.0" y1="592.3" x2="742.0" y2="592.3" class="grid"/>
+<text x="444.0" y="596.3" text-anchor="end" class="subtitle">0.4</text>
+<line x1="452.0" y1="559.0" x2="742.0" y2="559.0" class="grid"/>
+<text x="444.0" y="563.0" text-anchor="end" class="subtitle">0.6</text>
+<line x1="452.0" y1="684.0" x2="742.0" y2="684.0" class="axis"/>
+<line x1="452.0" y1="534.0" x2="452.0" y2="684.0" class="axis"/>
+<text x="452.0" y="702.0" text-anchor="middle" class="subtitle">1</text>
+<text x="590.7" y="702.0" text-anchor="middle" class="subtitle">12</text>
+<text x="742.0" y="702.0" text-anchor="middle" class="subtitle">24</text>
+<text x="597.0" y="717.0" text-anchor="middle" class="subtitle">Layer</text>
+<path d="M 452.00 658.70 L 464.61 658.70 L 477.22 659.44 L 489.83 658.80 L 502.43 658.99 L 515.04 659.05 L 527.65 658.84 L 540.26 658.87 L 552.87 659.14 L 565.48 659.14 L 578.09 659.04 L 590.70 658.90 L 603.30 659.09 L 615.91 658.88 L 628.52 659.08 L 641.13 659.22 L 653.74 659.28 L 666.35 658.79 L 678.96 659.55 L 691.57 658.65 L 704.17 659.13 L 716.78 659.40 L 729.39 658.97 L 742.00 658.88" class="line" stroke="#9467bd"/>
+<path d="M 452.00 659.21 L 464.61 659.27 L 477.22 659.09 L 489.83 659.08 L 502.43 658.57 L 515.04 659.16 L 527.65 659.46 L 540.26 658.94 L 552.87 659.34 L 565.48 659.12 L 578.09 658.93 L 590.70 658.62 L 603.30 659.01 L 615.91 659.16 L 628.52 659.31 L 641.13 658.84 L 653.74 658.87 L 666.35 659.32 L 678.96 658.77 L 691.57 659.04 L 704.17 659.27 L 716.78 659.35 L 729.39 658.86 L 742.00 658.80" class="line" stroke="#8c564b"/>
+<path d="M 452.00 659.18 L 464.61 659.11 L 477.22 659.21 L 489.83 658.81 L 502.43 659.53 L 515.04 659.12 L 527.65 659.22 L 540.26 658.80 L 552.87 658.85 L 565.48 659.20 L 578.09 658.95 L 590.70 659.21 L 603.30 658.97 L 615.91 659.36 L 628.52 658.86 L 641.13 658.96 L 653.74 658.95 L 666.35 659.06 L 678.96 658.82 L 691.57 659.04 L 704.17 658.94 L 716.78 659.12 L 729.39 659.05 L 742.00 658.81" class="line" stroke="#e377c2"/>
+<path d="M 452.00 658.93 L 464.61 658.77 L 477.22 659.13 L 489.83 658.87 L 502.43 659.38 L 515.04 658.93 L 527.65 658.90 L 540.26 658.97 L 552.87 658.74 L 565.48 658.89 L 578.09 659.24 L 590.70 659.27 L 603.30 658.77 L 615.91 658.67 L 628.52 658.84 L 641.13 659.07 L 653.74 658.90 L 666.35 659.29 L 678.96 658.84 L 691.57 658.74 L 704.17 659.05 L 716.78 658.64 L 729.39 658.84 L 742.00 659.21" class="line" stroke="#7f7f7f"/>
+<path d="M 452.00 591.53 L 464.61 582.90 L 477.22 598.92 L 489.83 583.49 L 502.43 587.09 L 515.04 602.62 L 527.65 587.49 L 540.26 597.11 L 552.87 595.40 L 565.48 603.21 L 578.09 555.35 L 590.70 566.98 L 603.30 573.61 L 615.91 562.46 L 628.52 570.37 L 641.13 588.60 L 653.74 578.14 L 666.35 573.11 L 678.96 588.27 L 691.57 585.73 L 704.17 609.03 L 716.78 589.69 L 729.39 582.38 L 742.00 564.86" class="line" stroke="#1f77b4"/>
+<path d="M 452.00 644.77 L 464.61 652.71 L 477.22 642.16 L 489.83 647.17 L 502.43 649.98 L 515.04 644.38 L 527.65 650.07 L 540.26 650.33 L 552.87 647.82 L 565.48 642.21 L 578.09 643.33 L 590.70 653.51 L 603.30 652.77 L 615.91 660.28 L 628.52 656.06 L 641.13 656.29 L 653.74 658.18 L 666.35 661.59 L 678.96 657.71 L 691.57 659.66 L 704.17 659.24 L 716.78 648.44 L 729.39 653.78 L 742.00 642.51" class="line" stroke="#ff7f0e"/>
+<path d="M 452.00 638.20 L 464.61 647.33 L 477.22 649.01 L 489.83 649.62 L 502.43 648.39 L 515.04 647.80 L 527.65 645.37 L 540.26 645.06 L 552.87 637.91 L 565.48 642.88 L 578.09 643.78 L 590.70 646.16 L 603.30 644.50 L 615.91 643.21 L 628.52 640.66 L 641.13 640.58 L 653.74 639.90 L 666.35 649.93 L 678.96 650.57 L 691.57 647.94 L 704.17 656.30 L 716.78 647.68 L 729.39 631.93 L 742.00 650.21" class="line" stroke="#2ca02c"/>
+<text x="92" y="740" class="panel-title">DistilBERT base (6 layers)</text>
+<line x1="92.0" y1="895.7" x2="382.0" y2="895.7" class="grid"/>
+<text x="84.0" y="899.7" text-anchor="end" class="subtitle">-0.1</text>
+<line x1="92.0" y1="879.0" x2="382.0" y2="879.0" class="zero"/>
+<text x="84.0" y="883.0" text-anchor="end" class="subtitle">0.0</text>
+<line x1="92.0" y1="845.7" x2="382.0" y2="845.7" class="grid"/>
+<text x="84.0" y="849.7" text-anchor="end" class="subtitle">0.2</text>
+<line x1="92.0" y1="812.3" x2="382.0" y2="812.3" class="grid"/>
+<text x="84.0" y="816.3" text-anchor="end" class="subtitle">0.4</text>
+<line x1="92.0" y1="779.0" x2="382.0" y2="779.0" class="grid"/>
+<text x="84.0" y="783.0" text-anchor="end" class="subtitle">0.6</text>
+<line x1="92.0" y1="904.0" x2="382.0" y2="904.0" class="axis"/>
+<line x1="92.0" y1="754.0" x2="92.0" y2="904.0" class="axis"/>
+<text x="92.0" y="922.0" text-anchor="middle" class="subtitle">1</text>
+<text x="208.0" y="922.0" text-anchor="middle" class="subtitle">3</text>
+<text x="382.0" y="922.0" text-anchor="middle" class="subtitle">6</text>
+<text x="237.0" y="937.0" text-anchor="middle" class="subtitle">Layer</text>
+<path d="M 92.00 879.18 L 150.00 879.33 L 208.00 878.97 L 266.00 878.27 L 324.00 879.29 L 382.00 879.24" class="line" stroke="#9467bd"/>
+<path d="M 92.00 879.78 L 150.00 879.29 L 208.00 879.12 L 266.00 879.36 L 324.00 879.83 L 382.00 879.00" class="line" stroke="#8c564b"/>
+<path d="M 92.00 879.27 L 150.00 879.35 L 208.00 878.78 L 266.00 878.82 L 324.00 879.20 L 382.00 879.32" class="line" stroke="#e377c2"/>
+<path d="M 92.00 879.12 L 150.00 879.08 L 208.00 879.07 L 266.00 879.10 L 324.00 878.85 L 382.00 879.12" class="line" stroke="#7f7f7f"/>
+<path d="M 92.00 778.93 L 150.00 897.20 L 208.00 802.48 L 266.00 781.66 L 324.00 813.75 L 382.00 828.73" class="line" stroke="#1f77b4"/>
+<path d="M 92.00 868.66 L 150.00 876.24 L 208.00 874.95 L 266.00 876.40 L 324.00 875.37 L 382.00 857.84" class="line" stroke="#ff7f0e"/>
+<path d="M 92.00 860.74 L 150.00 862.92 L 208.00 859.28 L 266.00 848.77 L 324.00 871.21 L 382.00 868.09" class="line" stroke="#2ca02c"/>
+<line x1="74" y1="964" x2="98" y2="964" class="line" stroke="#9467bd"/>
+<text x="106" y="968">WQ</text>
+<line x1="264" y1="964" x2="288" y2="964" class="line" stroke="#8c564b"/>
+<text x="296" y="968">WK</text>
+<line x1="454" y1="964" x2="478" y2="964" class="line" stroke="#e377c2"/>
+<text x="486" y="968">WV</text>
+<line x1="644" y1="964" x2="668" y2="964" class="line" stroke="#7f7f7f"/>
+<text x="676" y="968">WO</text>
+<line x1="74" y1="992" x2="98" y2="992" class="line" stroke="#1f77b4"/>
+<text x="106" y="996">QK product</text>
+<line x1="264" y1="992" x2="288" y2="992" class="line" stroke="#ff7f0e"/>
+<text x="296" y="996">OV / WVWO product</text>
+<line x1="494" y1="992" x2="518" y2="992" class="line" stroke="#2ca02c"/>
+<text x="526" y="996">MLP effective</text>
+</svg>

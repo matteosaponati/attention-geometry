@@ -1,0 +1,8 @@
+model_label,repo_id,matrix,plot_label,median,q1,q3,n_layers,convention
+DistilGPT2,distilbert/distilgpt2,Wqk,Wqk,-0.5070067793,-0.5663924813,-0.4575269669,6,plotted = -utils.scores.directionality_score(matrix)
+DistilGPT2,distilbert/distilgpt2,Wq,Wq,0.0955769867,-0.8425480500,0.7581567466,6,plotted = -utils.scores.directionality_score(matrix)
+DistilGPT2,distilbert/distilgpt2,Wk,Wk,0.9344542027,0.8951389641,0.9811313897,6,plotted = -utils.scores.directionality_score(matrix)
+DistilGPT2,distilbert/distilgpt2,Wv,Wv,-0.8863663673,-1.0000000000,-0.2324829940,6,plotted = -utils.scores.directionality_score(matrix)
+DistilGPT2,distilbert/distilgpt2,Wo,Wo,-0.6960862577,-0.9270533174,-0.2857773043,6,plotted = -utils.scores.directionality_score(matrix)
+DistilGPT2,distilbert/distilgpt2,Wov,Wov,-0.9752571881,-0.9908994138,-0.5875814185,6,plotted = -utils.scores.directionality_score(matrix)
+DistilGPT2,distilbert/distilgpt2,MLP effective,MLP,-0.5361436307,-0.5831886828,-0.3513208106,6,plotted = -utils.scores.directionality_score(matrix)

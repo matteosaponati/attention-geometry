@@ -1,0 +1,8 @@
+model_label,repo_id,matrix,plot_label,median,q1,q3,n_layers,formula
+DistilGPT2,distilbert/distilgpt2,Wqk,Wqk,0.1871111564,0.1323199262,0.2333475129,6,(tr(M^2)-sum(diag(M)^2))/(||M||_F^2-sum(diag(M)^2))
+DistilGPT2,distilbert/distilgpt2,Wq,Wq,0.0001879313,-0.0006139236,0.0008277896,6,(tr(M^2)-sum(diag(M)^2))/(||M||_F^2-sum(diag(M)^2))
+DistilGPT2,distilbert/distilgpt2,Wk,Wk,0.0004226517,-0.0009848273,0.0012165654,6,(tr(M^2)-sum(diag(M)^2))/(||M||_F^2-sum(diag(M)^2))
+DistilGPT2,distilbert/distilgpt2,Wv,Wv,0.0008578982,-0.0014201413,0.0022620812,6,(tr(M^2)-sum(diag(M)^2))/(||M||_F^2-sum(diag(M)^2))
+DistilGPT2,distilbert/distilgpt2,Wo,Wo,0.0009693067,0.0002108443,0.0014983469,6,(tr(M^2)-sum(diag(M)^2))/(||M||_F^2-sum(diag(M)^2))
+DistilGPT2,distilbert/distilgpt2,Wov,Wov,0.0733731694,0.0506053295,0.0952093863,6,(tr(M^2)-sum(diag(M)^2))/(||M||_F^2-sum(diag(M)^2))
+DistilGPT2,distilbert/distilgpt2,MLP effective,MLP,0.1053899321,0.0648910082,0.1286230178,6,(tr(M^2)-sum(diag(M)^2))/(||M||_F^2-sum(diag(M)^2))

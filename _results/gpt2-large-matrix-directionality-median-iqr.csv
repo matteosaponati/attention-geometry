@@ -1,0 +1,8 @@
+model_label,repo_id,matrix,plot_label,median,q1,q3,n_layers,convention
+GPT-2 large,gpt2-large,Wqk,Wqk,-0.3061010689,-0.3686868027,-0.2040668167,36,plotted = -utils.scores.directionality_score(matrix)
+GPT-2 large,gpt2-large,Wq,Wq,-0.8239561021,-0.9921109676,0.0419487320,36,plotted = -utils.scores.directionality_score(matrix)
+GPT-2 large,gpt2-large,Wk,Wk,0.4863058776,-0.0894077756,1.0000000000,36,plotted = -utils.scores.directionality_score(matrix)
+GPT-2 large,gpt2-large,Wv,Wv,-1.0000000000,-1.0000000000,-1.0000000000,36,plotted = -utils.scores.directionality_score(matrix)
+GPT-2 large,gpt2-large,Wo,Wo,-0.5940303504,-0.8142263293,-0.2525775284,36,plotted = -utils.scores.directionality_score(matrix)
+GPT-2 large,gpt2-large,Wov,Wov,-0.9793154001,-0.9946884811,-0.8893224001,36,plotted = -utils.scores.directionality_score(matrix)
+GPT-2 large,gpt2-large,MLP effective,MLP,-0.4762808979,-0.5974578112,-0.3006103411,36,plotted = -utils.scores.directionality_score(matrix)

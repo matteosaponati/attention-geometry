@@ -1,0 +1,8 @@
+model_label,repo_id,matrix,plot_label,median,q1,q3,n_layers
+DeBERTa-v2 xxlarge,microsoft/deberta-v2-xxlarge,Wqk,Wqk,0.2656750828,0.2387911305,0.2779532596,48
+DeBERTa-v2 xxlarge,microsoft/deberta-v2-xxlarge,Wq,Wq,-0.0000760830,-0.0006256425,0.0004039410,48
+DeBERTa-v2 xxlarge,microsoft/deberta-v2-xxlarge,Wk,Wk,-0.0004612972,-0.0006047679,-0.0000759329,48
+DeBERTa-v2 xxlarge,microsoft/deberta-v2-xxlarge,Wv,Wv,0.0002931387,-0.0001805341,0.0006909925,48
+DeBERTa-v2 xxlarge,microsoft/deberta-v2-xxlarge,Wo,Wo,0.0001243994,-0.0004592352,0.0007256347,48
+DeBERTa-v2 xxlarge,microsoft/deberta-v2-xxlarge,Wov,Wov,0.0287608868,0.0179325207,0.0378511036,48
+DeBERTa-v2 xxlarge,microsoft/deberta-v2-xxlarge,MLP effective,MLP,0.0764728226,0.0541565195,0.0950593092,48

@@ -1,0 +1,8 @@
+model_label,repo_id,matrix,plot_label,median,q1,q3,n_layers
+BERT large,bert-large-uncased,Wqk,Wqk,0.4355482757,0.3990257085,0.5131123662,24
+BERT large,bert-large-uncased,Wq,Wq,-0.0001025391,-0.0008245210,0.0008247165,24
+BERT large,bert-large-uncased,Wk,Wk,-0.0004815233,-0.0016122230,0.0007782546,24
+BERT large,bert-large-uncased,Wv,Wv,-0.0002465485,-0.0011175278,0.0004752668,24
+BERT large,bert-large-uncased,Wo,Wo,0.0006149313,-0.0004953563,0.0010678382,24
+BERT large,bert-large-uncased,Wov,Wov,0.0448811651,0.0141315252,0.0745790247,24
+BERT large,bert-large-uncased,MLP effective,MLP,0.0794254466,0.0627199364,0.1000619102,24

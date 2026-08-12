@@ -1,0 +1,8 @@
+model_label,repo_id,matrix,plot_label,median,q1,q3,n_layers,formula
+GPT-2 medium,gpt2-medium,Wqk,Wqk,0.1637232727,0.1365117601,0.2115247928,24,(tr(M^2)-sum(diag(M)^2))/(||M||_F^2-sum(diag(M)^2))
+GPT-2 medium,gpt2-medium,Wq,Wq,-0.0000166636,-0.0010987386,0.0006409520,24,(tr(M^2)-sum(diag(M)^2))/(||M||_F^2-sum(diag(M)^2))
+GPT-2 medium,gpt2-medium,Wk,Wk,-0.0003056315,-0.0009372844,0.0002932629,24,(tr(M^2)-sum(diag(M)^2))/(||M||_F^2-sum(diag(M)^2))
+GPT-2 medium,gpt2-medium,Wv,Wv,0.0001443391,-0.0005846771,0.0007399546,24,(tr(M^2)-sum(diag(M)^2))/(||M||_F^2-sum(diag(M)^2))
+GPT-2 medium,gpt2-medium,Wo,Wo,-0.0000316404,-0.0009526436,0.0009759301,24,(tr(M^2)-sum(diag(M)^2))/(||M||_F^2-sum(diag(M)^2))
+GPT-2 medium,gpt2-medium,Wov,Wov,0.0925888841,0.0701908858,0.1113051094,24,(tr(M^2)-sum(diag(M)^2))/(||M||_F^2-sum(diag(M)^2))
+GPT-2 medium,gpt2-medium,MLP effective,MLP,0.1265507583,0.0703639689,0.1681017265,24,(tr(M^2)-sum(diag(M)^2))/(||M||_F^2-sum(diag(M)^2))

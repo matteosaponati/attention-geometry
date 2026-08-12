@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 13px; fill: #222; }
+    .small { font-size: 12px; fill: #555; }
+    .axis { stroke: #333; stroke-width: 1.2; }
+    .grid { stroke: #ddd; stroke-width: 1; }
+    .line { fill: none; stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+    .qk { stroke: #1f77b4; }
+    .ov { stroke: #ff7f0e; }
+    .mlp { stroke: #2ca02c; }
+    .wq { stroke: #9467bd; }
+    .wk { stroke: #8c564b; }
+    .wv { stroke: #e377c2; }
+    .wo { stroke: #7f7f7f; }
+    .zero { stroke: #555; stroke-width: 1.2; }
+  </style>
+  <rect x="0" y="0" width="920" height="520" fill="white"/>
+  <text x="460" y="30" text-anchor="middle" font-size="18">BERT-base layer-wise symmetry score</text>
+  <text x="460" y="52" text-anchor="middle" class="small">Paper convention: 2 × raw symmetry − 1</text>
+
+  <!-- plot area: x 70..690, y 70..440; y range -0.12..0.64 -->
+  <line x1="70" y1="440" x2="690" y2="440" class="axis"/>
+  <line x1="70" y1="70" x2="70" y2="440" class="axis"/>
+
+  <line x1="70" y1="430.3" x2="690" y2="430.3" class="grid"/>
+  <line x1="70" y1="381.6" x2="690" y2="381.6" class="zero"/>
+  <line x1="70" y1="332.9" x2="690" y2="332.9" class="grid"/>
+  <line x1="70" y1="284.2" x2="690" y2="284.2" class="grid"/>
+  <line x1="70" y1="235.5" x2="690" y2="235.5" class="grid"/>
+  <line x1="70" y1="186.8" x2="690" y2="186.8" class="grid"/>
+  <line x1="70" y1="138.2" x2="690" y2="138.2" class="grid"/>
+  <line x1="70" y1="89.5" x2="690" y2="89.5" class="grid"/>
+
+  <text x="58" y="434" text-anchor="end" class="small">-0.1</text>
+  <text x="58" y="385" text-anchor="end" class="small">0.0</text>
+  <text x="58" y="337" text-anchor="end" class="small">0.1</text>
+  <text x="58" y="288" text-anchor="end" class="small">0.2</text>
+  <text x="58" y="239" text-anchor="end" class="small">0.3</text>
+  <text x="58" y="191" text-anchor="end" class="small">0.4</text>
+  <text x="58" y="142" text-anchor="end" class="small">0.5</text>
+  <text x="58" y="94" text-anchor="end" class="small">0.6</text>
+
+  <text x="380" y="490" text-anchor="middle">Layer</text>
+  <text transform="translate(20 255) rotate(-90)" text-anchor="middle">Symmetry score</text>
+
+  <g class="small">
+    <text x="70.0" y="462" text-anchor="middle">1</text>
+    <text x="126.4" y="462" text-anchor="middle">2</text>
+    <text x="182.7" y="462" text-anchor="middle">3</text>
+    <text x="239.1" y="462" text-anchor="middle">4</text>
+    <text x="295.5" y="462" text-anchor="middle">5</text>
+    <text x="351.8" y="462" text-anchor="middle">6</text>
+    <text x="408.2" y="462" text-anchor="middle">7</text>
+    <text x="464.5" y="462" text-anchor="middle">8</text>
+    <text x="520.9" y="462" text-anchor="middle">9</text>
+    <text x="577.3" y="462" text-anchor="middle">10</text>
+    <text x="633.6" y="462" text-anchor="middle">11</text>
+    <text x="690.0" y="462" text-anchor="middle">12</text>
+  </g>
+
+  <path class="line qk" d="M 70.0 119.1 L 126.4 84.1 L 182.7 426.8 L 239.1 99.7 L 295.5 136.4 L 351.8 102.3 L 408.2 147.4 L 464.5 85.2 L 520.9 130.2 L 577.3 173.0 L 633.6 198.1 L 690.0 191.9"/>
+  <path class="line ov" d="M 70.0 338.3 L 126.4 371.1 L 182.7 349.2 L 239.1 344.9 L 295.5 370.1 L 351.8 384.9 L 408.2 382.3 L 464.5 377.3 L 520.9 373.3 L 577.3 369.2 L 633.6 349.9 L 690.0 329.6"/>
+  <path class="line mlp" d="M 70.0 261.0 L 126.4 328.6 L 182.7 333.1 L 239.1 340.2 L 295.5 319.3 L 351.8 323.2 L 408.2 324.9 L 464.5 297.4 L 520.9 305.5 L 577.3 347.0 L 633.6 349.9 L 690.0 341.5"/>
+  <path class="line wq" d="M 70.0 381.5 L 126.4 381.4 L 182.7 382.1 L 239.1 380.5 L 295.5 381.1 L 351.8 380.3 L 408.2 380.7 L 464.5 380.7 L 520.9 380.9 L 577.3 380.0 L 633.6 381.4 L 690.0 381.6"/>
+  <path class="line wk" d="M 70.0 382.1 L 126.4 381.2 L 182.7 380.7 L 239.1 383.4 L 295.5 381.7 L 351.8 380.3 L 408.2 381.3 L 464.5 382.2 L 520.9 380.5 L 577.3 382.1 L 633.6 379.9 L 690.0 380.2"/>
+  <path class="line wv" d="M 70.0 381.5 L 126.4 381.4 L 182.7 380.8 L 239.1 380.0 L 295.5 381.7 L 351.8 378.9 L 408.2 381.9 L 464.5 380.7 L 520.9 381.1 L 577.3 380.7 L 633.6 381.0 L 690.0 382.3"/>
+  <path class="line wo" d="M 70.0 382.6 L 126.4 382.1 L 182.7 381.8 L 239.1 379.6 L 295.5 380.3 L 351.8 382.3 L 408.2 379.7 L 464.5 380.8 L 520.9 380.8 L 577.3 380.3 L 633.6 379.3 L 690.0 382.1"/>
+
+  <text x="205" y="414" class="small">QK dip at layer 3</text>
+  <text x="142" y="78" class="small">QK dominates</text>
+
+  <g transform="translate(725 92)">
+    <line x1="0" y1="0" x2="24" y2="0" class="line qk"/><text x="34" y="4">QK product</text>
+    <line x1="0" y1="28" x2="24" y2="28" class="line ov"/><text x="34" y="32">OV / WVWO product</text>
+    <line x1="0" y1="56" x2="24" y2="56" class="line mlp"/><text x="34" y="60">MLP effective</text>
+    <line x1="0" y1="84" x2="24" y2="84" class="line wq"/><text x="34" y="88">WQ</text>
+    <line x1="0" y1="112" x2="24" y2="112" class="line wk"/><text x="34" y="116">WK</text>
+    <line x1="0" y1="140" x2="24" y2="140" class="line wv"/><text x="34" y="144">WV</text>
+    <line x1="0" y1="168" x2="24" y2="168" class="line wo"/><text x="34" y="172">WO</text>
+  </g>
+</svg>
